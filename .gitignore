@@ -11,3 +11,24 @@ build/
 *.jks
 *.keystore
 .DS_Store
+
+# Firebase & Secrets
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+*firebase-adminsdk*.json
+
+# === OSINT Machine Privacy & Secrets Guardrails ===
+!.env.example
+*service-account*.json
+serviceAccountKey.json
+credentials.json
+client_secret*.json
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
